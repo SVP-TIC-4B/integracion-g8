@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robot Termómetro - Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="page-container">
+        <header class="header">
+            <div class="logo">ROBOT TERMÓMETRO</div>
+            <nav class="nav">
+                <a href="#contacto" class="nav-link">CONTACTO</a>
+                <div class="social-icons">
+                    <span class="icon"></span>
+                    <span class="icon"></span>
+                    <span class="icon"></span>
+                    <span class="icon"></span>
+                    <span class="icon"></span>
+                    <span class="icon"></span>
+                </div>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Mide tu salud<br>con precisión</h1>
+                <a href="#" class="btn-primary">PRUÉBALO AHORA!</a>
+            </div>
+            
+            <div class="hero-image-container">
+                <div class="robot-display">
+                    <span class="temp">36.5</span><span class="unit">°C</span>
+                </div>
+            </div>
+        </section>
+        
+        <main class="main-content">
+
+            <section class="robot-accion">
+                <h2>El Robot en Acción</h2>
+                <div class="steps-container">
+                    
+                    <div class="step">
+                        <div class="circle">1</div>
+                        <div class="step-image robot-off"></div>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                    <div class="step">
+                        <div class="circle">2</div>
+                        <div class="step-image robot-temp"></div>
+                        <div class="person-head"></div>
+                    </div>
+
+                    <div class="arrow">→</div>
+
+                    <div class="step">
+                        <div class="circle">3</div>
+                        <div class="step-image robot-happy"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="details-section">
+                
+                <div class="column funcionamiento-column">
+                    <h2>Funcionamiento</h2>
+                    <div class="func-image-container">
+                        <div class="thermometer"></div>
+                        <div class="microbit"></div>
+                    </div>
+                    
+                    <p>Al prender el robot, se enciende una luz verde indicando que ya está listo para comenzar. Se debe tocar el botón A y se apagará la luz, debe ser acercado al cuerpo para que detecte la temperatura, que será indicada en la pantalla. Si la temperatura corporal se encuentra entre 36° o 37.5° marca una carita feliz ya que es lo normal. Pero si es menor a 36° o mayor a 37.5° indica una carita triste porque significa que estás enfermo.</p>
+                </div>
+
+                <div class="column componentes-column">
+                    <h2>Componentes</h2>
+                    <p class="components-text">El robot integra sensores térmicos, un microcontrolador que procesa los datos y un sistema de comunicación para transmitir la información. Funciona con una microfuente de energía y está hecho con materiales biocompatibles que le permiten operar dentro del organismo sin causar daño.</p>
+                    
+                    <a href="https://docs.google.com/document/d/1jgCm1JHiID92LooIbfZ3v6WQP_veMtlVMAqu54AajcU/edit?usp=sharing" target="_blank" class="btn-secondary">
+                        INSTRUCTIVO DE CONSTRUCCIÓN →
+                    </a>
+                </div>
+
+            </section>
+            
+        </main>
+        
+        <footer>
+            <p>© 2025 Robot Termómetro</p>
+        </footer>
+    </div>
+
+</body>
+</html>
